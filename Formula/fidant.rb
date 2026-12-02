@@ -1,8 +1,4 @@
-require "language/node"
-
 class Fidant < Formula
-  include Language::Node::Shebang
-
   desc "Send files end-to-end encrypted from the command-line"
   homepage "https://fidant.se"
   url "https://github.com/fidant-labs/homebrew-tap/releases/download/v0.1.0/fidant-0.1.0.tgz"
@@ -18,7 +14,6 @@ class Fidant < Formula
     cd libexec do
       system "npm", "ci", "--omit=dev", *std_npm_args(prefix: false)
     end
-    rewrite_shebang detected_node_shebang, libexec/"dist/fidant.mjs"
     bin.install_symlink libexec/"dist/fidant.mjs" => "fidant"
   end
 
