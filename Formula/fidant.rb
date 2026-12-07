@@ -1,8 +1,8 @@
 class Fidant < Formula
   desc "Send files end-to-end encrypted from the command-line"
   homepage "https://fidant.se"
-  url "https://github.com/fidant-labs/homebrew-tap/releases/download/v0.4.0/fidant-0.4.0.tgz"
-  sha256 "6406edd3136ceb2981f3fae1af9e6aa3e6941464c08499e9f298052917047500"
+  url "https://github.com/fidant-labs/homebrew-tap/releases/download/v0.5.0/fidant-0.5.0.tgz"
+  sha256 "f5c87c53cee801d7706c3007deb19cc603be62c59920f3dfc76513ca98ee953e"
   license "MIT"
 
   depends_on "node"
